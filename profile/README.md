@@ -1,6 +1,6 @@
 <img src="https://github.com/docmd-io/docmd/blob/main/packages/ui/assets/images/docmd-logo-dark.png?raw=true" alt="docmd logo" width="180" />
 
-### Documentation for humans and machines.
+### Documentation for humans and AI agents.
 
 <b>Open source documentation compiler.</b>
 <br>
